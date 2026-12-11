@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeManage — Interactive Pitch Deck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dark">
+  <!-- Ambient Viewport Backdrop -->
+  <div class="viewport-bg" id="viewport-bg">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid-pattern"></div>
+  </div>
+
+  <!-- Top Progress Line -->
+  <div class="top-progress-track">
+    <div class="top-progress-fill" id="top-progress-fill"></div>
+  </div>
+
+  <!-- Main 16:9 Scaled Presentation Stage -->
+  <main class="deck-viewport" id="deck-viewport">
+    <div class="deck-stage" id="deck-stage">
+
+      <!-- Persistent Morphing Logo Mark (SVG only, no text) -->
+      <div class="persistent-logo pos-header-dark" id="persistent-logo" aria-label="LifeManage Logo">
+        <div class="logo-aura"></div>
+        <svg class="lm-svg" viewBox="0 0 120 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="lmGradLeft" x1="12" y1="14" x2="58" y2="62" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#4F46E5"/><stop offset="100%" stop-color="#3730A3"/>
+            </linearGradient>
+            <linearGradient id="lmGradDiag" x1="32" y1="14" x2="58" y2="57" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#6366F1"/><stop offset="100%" stop-color="#4338CA"/>
+            </linearGradient>
+            <linearGradient id="lmGradViolet" x1="58" y1="14" x2="108" y2="74" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#8B5CF6"/><stop offset="100%" stop-color="#7C3AED"/>
+            </linearGradient>
+            <linearGradient id="lmGradBase" x1="12" y1="72" x2="58" y2="92" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#6D28D9"/>
+            </linearGradient>
+            <linearGradient id="lmGradEm1" x1="58" y1="56" x2="80" y2="92" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#059669"/>
+            </linearGradient>
+          </defs>
+          <polygon class="lm-facet" points="12,74 32,60 32,74" fill="#312E81"/>
+          <polygon class="lm-facet" points="12,28 32,14 32,72 12,74" fill="url(#lmGradLeft)"/>
+          <polygon class="lm-facet" points="12,74 32,72 58,72 58,92 31,92" fill="url(#lmGradBase)"/>
+          <polygon class="lm-facet" points="32,14 58,35 58,57 32,38" fill="url(#lmGradDiag)"/>
+          <polygon class="lm-facet" points="58,35 88,39 58,57" fill="#5B21B6"/>
+          <polygon class="lm-facet" points="58,35 88,14 108,28 108,74 86,56 86,39 58,57" fill="url(#lmGradViolet)"/>
+          <polygon class="lm-tri lm-tri-1" points="58,56 80,74 58,92" fill="url(#lmGradEm1)"/>
+          <polygon class="lm-tri lm-tri-2" points="86,56 108,74 86,92" fill="url(#lmGradEm1)"/>
+        </svg>
+      </div>
+
+      <!-- Phone-to-Dashboard Morph Proxy Overlay -->
+      <div class="morph-phone-proxy" id="morph-phone-proxy" aria-hidden="true"></div>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 01: COVER & PHONE LOCK SCREEN (DEEP BLUE LUXURY)              -->
+      <!-- =================================================================== -->
+      <section class="slide active" data-slide="1" data-theme="blue" data-logo="header-dark">
+        <div class="s1-top-bar">
+          <div class="s1-brand-slot">
+            <span class="brand-name-pill">LifeManage</span>
+            <span class="stack-pill"><i class="dot-emerald"></i> Apps Script</span>
+            <span class="stack-pill"><i class="dot-indigo"></i> Google Sheets</span>
+            <span class="stack-pill"><i class="dot-violet"></i> Google Calendar</span>
+          </div>
+          <span class="eyebrow-badge">INTERACTIVE PITCH DECK · 2026</span>
+        </div>
+
+        <div class="s1-grid">
+          <div class="s1-left">
+            <div class="pill-tag-dark stagger-item">IDE BISNIS · PERSONAL & FAMILY ECOSYSTEM</div>
+            <h1 class="hero-title stagger-item">
+              Personal<br/>Management<br/><span class="text-gradient">Platform</span>
+            </h1>
+            <p class="hero-sub stagger-item">One Platform to Manage Your Everyday Life.</p>
+
+            <div class="s1-kpi-row stagger-item">
+              <div class="s1-kpi-chip"><span class="kpi-num">6</span> Modul Terpadu</div>
+              <div class="s1-kpi-chip"><span class="kpi-num">0</span> Tagihan Terlewat</div>
+              <div class="s1-kpi-chip"><span class="kpi-num">AI</span> Smart Scanner</div>
+            </div>
+
+            <div class="s1-mini-bento stagger-item">
+              <div class="s1-mb-item"><span class="dot-indigo"></span> <b>Keuangan & Sub</b><small>Tagihan, cicilan, auto-rollover</small></div>
+              <div class="s1-mb-item"><span class="dot-emerald"></span> <b>Family & Kalender</b><small>SPP, agenda keluarga, H-3 alert</small></div>
+              <div class="s1-mb-item"><span class="dot-violet"></span> <b>Aset, Dokumen & AI</b><small>Servis STNK, SIM/Paspor, OCR</small></div>
+            </div>
+
+            <div class="s1-cta-wrap stagger-item">
+              <button class="cta-unlock-btn" id="btn-unlock-hero">
+                <span class="btn-shimmer"></span>
+                <span class="unlock-icon">🔓</span>
+                <span>Unlock Dashboard Interaktif</span>
+                <span class="arrow-slide">→</span>
+              </button>
+              <div class="mini-app-strip">
+                <span class="app-badge ab-nf" title="Netflix">N</span>
+                <span class="app-badge ab-sp" title="Spotify">♪</span>
+                <span class="app-badge ab-yt" title="YouTube">▶</span>
+                <span class="app-badge ab-gpt" title="ChatGPT">✦</span>
+                <small>+12 layanan terpantau</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="s1-right">
+            <div class="orbit-ring orbit-outer spin-slow"></div>
+            <div class="orbit-ring orbit-inner spin-reverse"></div>
+
+            <div class="orbit-chip oc-1 float-a"><span class="oc-ic bg-indigo">▶</span> Subscription</div>
+            <div class="orbit-chip oc-2 float-b"><span class="oc-ic bg-emerald">💳</span> Tagihan</div>
+            <div class="orbit-chip oc-3 float-c"><span class="oc-ic bg-violet">👪</span> Keluarga</div>
+            <div class="orbit-chip oc-4 float-a"><span class="oc-ic bg-indigo">🚗</span> Kendaraan</div>
+            <div class="orbit-chip oc-5 float-b"><span class="oc-ic bg-emerald">📄</span> Dokumen</div>
+            <div class="orbit-chip oc-6 float-c"><span class="oc-ic bg-violet">✨</span> AI Scan</div>
+
+            <div class="hero-phone" id="hero-phone" title="Klik untuk membuka Dashboard">
+              <div class="phone-notch"></div>
+              <div class="phone-status-bar"><span>09:41</span><span>5G · 100%</span></div>
+              <div class="phone-lock-head">
+                <div class="lock-badge pulse-glow" id="phone-lock-icon">🔒</div>
+                <div class="phone-time">09:41</div>
+                <div class="phone-date">Jumat, 27 November</div>
+              </div>
+              <div class="phone-notifs">
+                <div class="p-notif notif-rose">
+                  <span class="pn-dot blink-rose"></span>
+                  <div><strong>⚠️ Kartu Kredit BCA · Terlewat</strong><small>Rp 2.500.000 · Segera selesaikan</small></div>
+                </div>
+                <div class="p-notif notif-amber">
+                  <span class="pn-dot blink-amber"></span>
+                  <div><strong>⏳ SPP Sekolah Anak · H-3</strong><small>Rp 1.200.000 · Jatuh tempo 30 Nov</small></div>
+                </div>
+                <div class="p-notif notif-emerald">
+                  <span class="pn-dot"></span>
+                  <div><strong>✓ Netflix · Auto-Rollover Aktif</strong><small>Rp 186.000 · Lunas bulan ini</small></div>
+                </div>
+              </div>
+              <div class="phone-swipe-hint">Klik untuk Unlock & Morph →</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 02: HERO DEMO — DASHBOARD UTAMA (CLEAN SAAS #f8fafc)          -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="2" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Dashboard Utama</h2>
+          </div>
+          <div class="sh-right">
+            <div class="filter-pills" id="dash-filter-pills">
+              <button class="f-pill active" data-filter="all">Semua (6)</button>
+              <button class="f-pill pill-emerald" data-filter="lunas">✓ Lunas</button>
+              <button class="f-pill pill-amber" data-filter="h3">⏳ H-3</button>
+              <button class="f-pill pill-rose" data-filter="terlewat">⚠️ Terlewat</button>
+            </div>
+          </div>
+        </header>
+
+        <div class="bento-dash-grid" id="dashboard-morph-target">
+          <div class="dash-col-left">
+            <div class="bento-card dark-kpi-card stagger-item">
+              <div class="dk-top">
+                <div>
+                  <span class="dk-label">TOTAL KEWAJIBAN BULAN INI</span>
+                  <div class="dk-value" id="dash-total-counter" data-target="8450000">Rp 8.450.000</div>
+                </div>
+                <div class="dk-badges">
+                  <span class="status-badge badge-amber blink-soft">⏳ 3 Mendatang</span>
+                  <span class="status-badge badge-rose blink-soft">⚠️ 1 Terlewat</span>
+                </div>
+              </div>
+              <svg class="sparkline-svg" viewBox="0 0 360 54" fill="none">
+                <path class="spark-area" d="M0 44 C45 36, 80 42, 120 28 C160 15, 200 32, 240 20 C280 9, 320 18, 354 8 L354 54 L0 54 Z" fill="url(#sparkGrad)"/>
+                <path class="spark-line" d="M0 44 C45 36, 80 42, 120 28 C160 15, 200 32, 240 20 C280 9, 320 18, 354 8" stroke="#818CF8" stroke-width="2.5" stroke-linecap="round"/>
+                <circle class="spark-dot" cx="354" cy="8" r="4.5" fill="#10B981"/>
+                <defs>
+                  <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.38"/><stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+
+            <div class="quick-mod-row stagger-item">
+              <div class="qm-tile"><span class="qm-ic ic-indigo">▶</span><b>Subscription</b><small>5 Aktif</small></div>
+              <div class="qm-tile"><span class="qm-ic ic-violet">💳</span><b>Tagihan</b><small>4 Rutin</small></div>
+              <div class="qm-tile"><span class="qm-ic ic-emerald">👪</span><b>Keluarga</b><small>4 Profil</small></div>
+              <div class="qm-tile"><span class="qm-ic ic-amber">🚗</span><b>Kendaraan</b><small>2 Unit</small></div>
+            </div>
+
+            <div class="bento-card stagger-item">
+              <div class="bc-head">
+                <h3>Komposisi Biaya per Kategori</h3>
+                <span class="micro-pill">Nov 2026</span>
+              </div>
+              <div class="cat-bars" id="cat-bars">
+                <div class="cat-row"><div class="cat-lbl"><span>Tagihan & Cicilan</span><b>45% · Rp 3,80 jt</b></div><div class="bar-track"><div class="bar-fill fill-indigo" data-pct="45"></div></div></div>
+                <div class="cat-row"><div class="cat-lbl"><span>Pendidikan Keluarga</span><b>28% · Rp 2,37 jt</b></div><div class="bar-track"><div class="bar-fill fill-violet" data-pct="28"></div></div></div>
+                <div class="cat-row"><div class="cat-lbl"><span>Subscription Digital</span><b>15% · Rp 1,27 jt</b></div><div class="bar-track"><div class="bar-fill fill-emerald" data-pct="15"></div></div></div>
+                <div class="cat-row"><div class="cat-lbl"><span>Kendaraan & Dokumen</span><b>12% · Rp 1,01 jt</b></div><div class="bar-track"><div class="bar-fill fill-amber" data-pct="12"></div></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-col-right">
+            <div class="bento-card dash-upcoming-card stagger-item">
+              <div class="bc-head">
+                <h3>Sorotan Pembayaran Terdekat</h3>
+                <span class="micro-pill">Sync Sheets ⇄ Calendar</span>
+              </div>
+              <div class="upcoming-list" id="dash-upcoming-list">
+                <div class="up-item" data-status="terlewat">
+                  <div class="brand-logo-sq bl-bca">BCA</div>
+                  <div class="up-info"><b>Kartu Kredit BCA</b><small>Jatuh tempo 18 Nov 2026</small></div>
+                  <div class="up-right"><b>Rp 2.500.000</b><span class="status-badge badge-rose blink-soft">⚠️ Terlewat</span></div>
+                </div>
+                <div class="up-item" data-status="h3">
+                  <div class="up-ic bg-amber-soft">🎓</div>
+                  <div class="up-info"><b>SPP Sekolah Anak</b><small>Jatuh tempo 30 Nov 2026</small></div>
+                  <div class="up-right"><b>Rp 1.200.000</b><span class="status-badge badge-amber blink-soft">⏳ H-3</span></div>
+                </div>
+                <div class="up-item" data-status="h3">
+                  <div class="brand-logo-sq bl-pln">⚡</div>
+                  <div class="up-info"><b>Listrik PLN & Internet</b><small>Jatuh tempo 30 Nov 2026</small></div>
+                  <div class="up-right"><b>Rp 750.000</b><span class="status-badge badge-amber">⏳ H-3</span></div>
+                </div>
+                <div class="up-item" data-status="h3">
+                  <div class="up-ic bg-amber-soft">🪪</div>
+                  <div class="up-info"><b>Perpanjangan SIM A</b><small>Masa berlaku 30 Nov 2026</small></div>
+                  <div class="up-right"><b>Dokumen</b><span class="status-badge badge-amber">⏳ H-3</span></div>
+                </div>
+                <div class="up-item" data-status="lunas">
+                  <div class="brand-logo-sq bl-nf">N</div>
+                  <div class="up-info"><b>Netflix Family</b><small>Auto-Rollover → 28 Des</small></div>
+                  <div class="up-right"><b>Rp 186.000</b><span class="status-badge badge-emerald">✓ Lunas</span></div>
+                </div>
+                <div class="up-item" data-status="lunas">
+                  <div class="brand-logo-sq bl-sp">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="12" cy="12" r="10" fill="#1DB954"/><path d="M7 9.5c3.5-1 7-.7 10 .8M7.8 12.8c2.8-.8 5.8-.5 8.2.7M8.5 15.8c2.2-.6 4.5-.4 6.5.5" stroke="#0B132B" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  </div>
+                  <div class="up-info"><b>Spotify Duo</b><small>Auto-Rollover → 25 Des</small></div>
+                  <div class="up-right"><b>Rp 71.500</b><span class="status-badge badge-emerald">✓ Lunas</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="dash-bottom-pair stagger-item">
+              <div class="bento-card mini-cal-box">
+                <div class="bc-head"><h4>Kalender Terintegrasi</h4><span class="micro-pill">Nov</span></div>
+                <div class="mini-days">
+                  <span>16</span><span>17</span><span class="md-rose">18</span><span>19</span><span class="md-indigo">20</span><span>21</span><span>22</span>
+                  <span>23</span><span>24</span><span class="md-emerald">25</span><span>26</span><span class="md-today">27</span><span class="md-emerald">28</span><span>29</span>
+                  <span class="md-amber">30</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span>
+                </div>
+              </div>
+              <div class="bento-card mini-fam-box">
+                <div class="bc-head"><h4>Family Overview</h4><span class="micro-pill">4 Aktif</span></div>
+                <div class="avatar-stack">
+                  <span class="av av-1">A</span><span class="av av-2">I</span><span class="av av-3">D</span><span class="av av-4">B</span>
+                  <small>Sinkron jadwal & tagihan keluarga</small>
+                </div>
+                <div class="mini-alert-row">
+                  <span class="status-badge badge-emerald">✓ 14 Selesai</span>
+                  <span class="status-badge badge-indigo">Google Sync ON</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 03: LATAR BELAKANG BISNIS INI (DEEP BLUE LUXURY + RICH ART)   -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="3" data-theme="blue" data-logo="header-dark">
+        <header class="slide-header header-dark">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Latar Belakang Bisnis Ini</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-rose blink-soft">6 Masalah Kritis Harian</span></div>
+        </header>
+
+        <div class="s3-grid">
+          <!-- Card 1: Subscription Tersebar dengan Logo App Berserakan! -->
+          <div class="bento-card pain-card pain-chaos stagger-item">
+            <div class="pc-top">
+              <span class="status-badge badge-indigo">6+ Aplikasi Berbayar</span>
+              <span class="micro-pill-dark">Tersebar</span>
+            </div>
+            <div class="chaos-logos-stage">
+              <div class="chaos-app ca-1 float-a" title="Netflix">
+                <span class="brand-logo-sq bl-nf">N</span><i class="due-tag">Tgl 12</i>
+              </div>
+              <div class="chaos-app ca-2 float-b" title="Spotify">
+                <span class="brand-logo-sq bl-sp"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="12" cy="12" r="10" fill="#1DB954"/><path d="M7 9.5c3.5-1 7-.7 10 .8M7.8 12.8c2.8-.8 5.8-.5 8.2.7" stroke="#0B132B" stroke-width="1.8" stroke-linecap="round"/></svg></span><i class="due-tag">Tgl 25</i>
+              </div>
+              <div class="chaos-app ca-3 float-c" title="YouTube">
+                <span class="brand-logo-sq bl-yt">▶</span><i class="due-tag">Tgl 03</i>
+              </div>
+              <div class="chaos-app ca-4 float-a" title="ChatGPT">
+                <span class="brand-logo-sq bl-gpt">✦</span><i class="due-tag">Tgl 19</i>
+              </div>
+              <div class="chaos-app ca-5 float-b" title="Disney+">
+                <span class="brand-logo-sq bl-dis">D+</span><i class="due-tag">Tgl 28</i>
+              </div>
+              <div class="chaos-app ca-6 float-c" title="iCloud+">
+                <span class="brand-logo-sq bl-ic">☁</span><i class="due-tag">Tgl 08</i>
+              </div>
+            </div>
+            <div>
+              <h3>Subscription Tersebar</h3>
+              <p>Netflix, Spotify, YouTube, & layanan lain beda tanggal tagih.</p>
+            </div>
+          </div>
+
+          <!-- Card 2: Risiko Telat Bayar dengan Kartu Kredit & Denda Visual -->
+          <div class="bento-card pain-card stagger-item">
+            <div class="pc-top">
+              <span class="status-badge badge-rose blink-soft">⚠️ Denda 2–5%</span>
+              <span class="micro-pill-dark">Kredit & Cicilan</span>
+            </div>
+            <div class="pain-visual-box pvb-rose">
+              <div class="mini-cc">
+                <div class="mcc-chip"></div>
+                <div class="mcc-num">•••• 4829</div>
+                <div class="mcc-bot"><span>BCA · VISA</span><b class="blink-rose-txt">OVERDUE!</b></div>
+              </div>
+              <div class="penalty-pill">+Rp 175rb Denda</div>
+            </div>
+            <div>
+              <h3>Risiko Telat Bayar</h3>
+              <p>Kartu kredit & cicilan bulanan rawan lupa saat sibuk.</p>
+            </div>
+          </div>
+
+          <!-- Card 3: Biaya Pendidikan Anak -->
+          <div class="bento-card pain-card stagger-item">
+            <div class="pc-top">
+              <span class="status-badge badge-amber blink-soft">⏳ Jadwal SPP</span>
+              <span class="micro-pill-dark">Pendidikan</span>
+            </div>
+            <div class="pain-visual-box pvb-amber">
+              <div class="edu-visual">
+                <span class="edu-cap">🎓</span>
+                <div class="edu-tags">
+                  <span>SPP Bulanan · Tgl 10</span>
+                  <span>Uang Les · Tgl 20</span>
+                  <span>Buku & Kegiatan</span>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3>Biaya Pendidikan Anak</h3>
+              <p>Pembayaran sekolah & les anak sering tercampur anggaran.</p>
+            </div>
+          </div>
+
+          <!-- Card 4: Perawatan Kendaraan -->
+          <div class="bento-card pain-card stagger-item">
+            <div class="pc-top">
+              <span class="status-badge badge-indigo">Servis & STNK</span>
+              <span class="micro-pill-dark">Kendaraan</span>
+            </div>
+            <div class="pain-visual-box pvb-indigo">
+              <div class="car-visual">
+                <svg viewBox="0 0 120 50" width="94" height="40" fill="none">
+                  <path d="M18 32 L28 16 C31 12 36 10 42 10 H74 C80 10 85 12 89 17 L102 22 C108 24 112 28 112 34 V38 H10 V34 C10 32 14 32 18 32 Z" fill="#312E81" stroke="#818CF8" stroke-width="2"/>
+                  <circle cx="32" cy="39" r="7" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+                  <circle cx="88" cy="39" r="7" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+                </svg>
+                <div class="car-alerts"><span>🔧 Oli +40rb km</span><span>🪪 Pajak STNK</span></div>
+              </div>
+            </div>
+            <div>
+              <h3>Perawatan Kendaraan</h3>
+              <p>Jadwal servis rutin, pajak tahunan, & asuransi sering terlewat.</p>
+            </div>
+          </div>
+
+          <!-- Card 5: Dokumen Kedaluwarsa -->
+          <div class="bento-card pain-card stagger-item">
+            <div class="pc-top">
+              <span class="status-badge badge-rose">SIM · Paspor</span>
+              <span class="micro-pill-dark">Masa Berlaku</span>
+            </div>
+            <div class="pain-visual-box pvb-violet">
+              <div class="doc-fan">
+                <div class="df-card df-1">KTP</div>
+                <div class="df-card df-2">SIM A <i class="blink-amber-txt">EXP!</i></div>
+                <div class="df-card df-3">PASPOR</div>
+              </div>
+            </div>
+            <div>
+              <h3>Dokumen Kedaluwarsa</h3>
+              <p>Masa berlaku SIM, paspor, & polis asuransi sering terlupakan.</p>
+            </div>
+          </div>
+
+          <!-- Card 6: Info Keluarga Terpisah -->
+          <div class="bento-card pain-card stagger-item">
+            <div class="pc-top">
+              <span class="status-badge badge-violet">Data Terputus</span>
+              <span class="micro-pill-dark">Keluarga</span>
+            </div>
+            <div class="pain-visual-box pvb-slate">
+              <div class="disconn-visual">
+                <span class="av av-1">A</span>
+                <span class="broken-link blink-soft">✕</span>
+                <span class="av av-2">I</span>
+                <span class="broken-link blink-soft">✕</span>
+                <span class="av av-3">D</span>
+              </div>
+              <small>Chat WA · Notes · Spreadsheet terpisah</small>
+            </div>
+            <div>
+              <h3>Keluarga Tidak Sinkron</h3>
+              <p>Informasi penting tersebar & tidak terintegrasi antar anggota.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-banner-dark glow-indigo stagger-item">
+          <div class="bb-left">
+            <span class="bb-tag">PELUANG BISNIS</span>
+            <div>
+              <strong>Satu Platform Terintegrasi Personal & Keluarga</strong>
+              <small>Menggabungkan pencatatan fleksibel, kalender otomatis, & AI dalam ekosistem Google.</small>
+            </div>
+          </div>
+          <div class="bb-flow">
+            <span class="flow-chip">Apps Script</span>
+            <span class="flow-pulse-arrow">⟶</span>
+            <span class="flow-chip">Google Sheets</span>
+            <span class="flow-pulse-arrow">⟶</span>
+            <span class="flow-chip chip-em">Google Calendar</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 04: LOGO MORPH INTERLUDE 1 (DEEP BLUE LUXURY)                 -->
+      <!-- =================================================================== -->
+      <section class="slide slide-interlude" data-slide="4" data-theme="blue" data-logo="center">
+        <div class="interlude-rings">
+          <div class="orbit-ring orbit-outer spin-slow"></div>
+          <div class="orbit-ring orbit-inner spin-reverse"></div>
+        </div>
+        <div class="interlude-content">
+          <div class="interlude-logo-spacer"></div>
+          <div class="interlude-pill stagger-item">BAGIAN 01 · CARA KERJA & EKOSISTEM FITUR</div>
+          <h2 class="interlude-title stagger-item">Arsitektur Ringan Berbasis Google</h2>
+          <div class="interlude-orbit-cards stagger-item">
+            <div class="io-card float-a"><span class="g-ic g-gas">⚡</span><b>Google Apps Script</b><small>Otomasi & Rollover</small></div>
+            <div class="io-card float-b"><span class="g-ic g-sh">⊞</span><b>Google Sheets</b><small>Database Real-Time</small></div>
+            <div class="io-card float-c"><span class="g-ic g-cal">31</span><b>Google Calendar</b><small>Notifikasi Terjadwal</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 05: BAGAIMANA BISNIS INI BEKERJA (CLEAN SAAS)                 -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="5" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Bagaimana Bisnis Ini Bekerja?</h2>
+          </div>
+          <div class="sh-right"><span class="micro-pill">Klik Langkah untuk Simulasi Alur</span></div>
+        </header>
+
+        <div class="s5-pipeline" id="s5-pipeline">
+          <div class="bento-card step-col active-step stagger-item" data-step="1">
+            <span class="step-num bg-indigo">01</span>
+            <h3>Pengguna Mendaftar</h3>
+            <div class="mini-ui-box">
+              <div class="mu-toggle"><span class="active">Personal</span><span>Family</span></div>
+              <small>Pilih mode akun individu atau keluarga</small>
+            </div>
+            <div class="step-tags"><span>Setup 1 Menit</span><span>Multi-Profil</span></div>
+          </div>
+
+          <div class="pipe-connector"><span class="pipe-dot"></span></div>
+
+          <div class="bento-card step-col stagger-item" data-step="2">
+            <span class="step-num bg-violet">02</span>
+            <h3>Input Kewajiban</h3>
+            <div class="mini-ui-box">
+              <div class="mu-chips">
+                <span class="mini-nf">Netflix</span><span class="mini-sp">Spotify</span><span>🚗 STNK</span><span>📄 SIM</span>
+              </div>
+              <small>Input cepat atau via AI Smart Scan</small>
+            </div>
+            <div class="step-tags"><span>Cepat</span><span>Terstruktur</span></div>
+          </div>
+
+          <div class="pipe-connector"><span class="pipe-dot"></span></div>
+
+          <div class="bento-card step-col stagger-item" data-step="3">
+            <span class="step-num bg-indigo">03</span>
+            <h3>Data Terintegrasi</h3>
+            <div class="mini-ui-box">
+              <div class="mu-sync"><span class="spin-slow-sm">🔄</span> <b>Sheets ⇄ Calendar</b></div>
+              <small>Tersimpan aman & tersinkron otomatis</small>
+            </div>
+            <div class="step-tags"><span>Cloud Safe</span><span>Real-Time</span></div>
+          </div>
+
+          <div class="pipe-connector"><span class="pipe-dot"></span></div>
+
+          <div class="bento-card step-col stagger-item" data-step="4">
+            <span class="step-num bg-amber">04</span>
+            <h3>Pengingat Otomatis</h3>
+            <div class="mini-ui-box">
+              <div class="mu-alert blink-soft">⏳ <b>H-3</b> · SPP Anak Due</div>
+              <small>Notifikasi sesuai prioritas & tenggat</small>
+            </div>
+            <div class="step-tags"><span>H-3 Alert</span><span>⚠️ Overdue</span></div>
+          </div>
+        </div>
+
+        <div class="s5-bottom-grid stagger-item">
+          <div class="bento-card hasil-card">
+            <span class="hc-badge">HASIL AKHIR</span>
+            <div class="hc-metrics">
+              <div><strong>100%</strong><small>Terorganisasi</small></div>
+              <div><strong>Real-Time</strong><small>Terpantau</small></div>
+              <div><strong class="text-emerald">0</strong><small>Tagihan Terlewat</small></div>
+            </div>
+          </div>
+          <div class="bento-banner-dark compact">
+            <div class="sync-live-row">
+              <span class="live-dot blink-emerald"></span>
+              <strong id="s5-live-label">Langkah 01: Akun Personal / Family siap terhubung</strong>
+              <span class="sl-pill pill-em">0 Terlambat</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 06: MANAGE YOUR PAYMENTS (DEEP BLUE LUXURY + INTERACTIVE)     -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="6" data-theme="blue" data-logo="header-dark">
+        <header class="slide-header header-dark">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Manage Your Payments</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-emerald">Klik Layanan untuk Uji Auto-Rollover</span></div>
+        </header>
+
+        <div class="s6-split">
+          <div class="s6-left">
+            <div class="bento-card pay-pillar stagger-item">
+              <div class="pp-head">
+                <span class="qm-ic ic-indigo">▶</span>
+                <div><h3>Subscription Management</h3><small>Klik kartu brand di bawah untuk memuat ke simulator</small></div>
+              </div>
+              <div class="brand-tiles-row interactive-tiles" id="pay-tiles-sub">
+                <button class="bt-card active-tile" data-title="Netflix Family" data-price="Rp 186.000" data-date="28 Nov 2026" data-next="28 Des 2026" data-method="Auto-Debit BCA">
+                  <span class="brand-logo-sq bl-nf">N</span><b>Netflix</b><small>Rp 186rb</small>
+                </button>
+                <button class="bt-card" data-title="Spotify Duo" data-price="Rp 71.500" data-date="25 Nov 2026" data-next="25 Des 2026" data-method="GoPay Auto">
+                  <span class="brand-logo-sq bl-sp"><svg viewBox="0 0 24 24" width="18" height="18" fill="none"><circle cx="12" cy="12" r="10" fill="#1DB954"/><path d="M7 9.5c3.5-1 7-.7 10 .8M7.8 12.8c2.8-.8 5.8-.5 8.2.7" stroke="#0B132B" stroke-width="1.8" stroke-linecap="round"/></svg></span><b>Spotify</b><small>Rp 71,5rb</small>
+                </button>
+                <button class="bt-card" data-title="YouTube Premium" data-price="Rp 69.000" data-date="29 Nov 2026" data-next="29 Des 2026" data-method="Visa Mandiri">
+                  <span class="brand-logo-sq bl-yt">▶</span><b>YouTube</b><small>Rp 69rb</small>
+                </button>
+                <button class="bt-card" data-title="ChatGPT Plus" data-price="Rp 310.000" data-date="30 Nov 2026" data-next="30 Des 2026" data-method="Kartu Kredit BCA">
+                  <span class="brand-logo-sq bl-gpt">✦</span><b>ChatGPT</b><small>Rp 310rb</small>
+                </button>
+              </div>
+              <div class="feature-pill-grid dark-pills">
+                <span>✓ Tanggal Perpanjangan</span><span>✓ Riwayat Harga</span>
+                <span>✓ Metode Pembayaran</span><span>✓ Status Aktif / Expired</span>
+              </div>
+            </div>
+
+            <div class="bento-card pay-pillar stagger-item">
+              <div class="pp-head">
+                <span class="qm-ic ic-violet">💳</span>
+                <div><h3>Financial Management</h3><small>Tagihan utilitas, kartu kredit, cicilan, & pinjaman</small></div>
+              </div>
+              <div class="brand-tiles-row interactive-tiles" id="pay-tiles-fin">
+                <button class="bt-card" data-title="Listrik PLN" data-price="Rp 485.000" data-date="20 Nov 2026" data-next="20 Des 2026" data-method="VA BCA">
+                  <span class="brand-logo-sq bl-pln">⚡</span><b>Listrik</b><small>Rp 485rb</small>
+                </button>
+                <button class="bt-card" data-title="Internet Fiber" data-price="Rp 350.000" data-date="28 Nov 2026" data-next="28 Des 2026" data-method="Auto-Debit">
+                  <span class="brand-logo-sq bl-net">🌐</span><b>Internet</b><small>Rp 350rb</small>
+                </button>
+                <button class="bt-card" data-title="Air PDAM" data-price="Rp 140.000" data-date="24 Nov 2026" data-next="24 Des 2026" data-method="OVO / QRIS">
+                  <span class="brand-logo-sq bl-air">💧</span><b>Air PDAM</b><small>Rp 140rb</small>
+                </button>
+                <button class="bt-card" data-title="Kartu Kredit BCA" data-price="Rp 2.500.000" data-date="18 Nov 2026" data-next="18 Des 2026" data-method="Transfer BCA">
+                  <span class="brand-logo-sq bl-bca">BCA</span><b>Cicilan/CC</b><small>Rp 2,5jt</small>
+                </button>
+              </div>
+              <div class="feature-pill-grid dark-pills">
+                <span>✓ Utilitas Rumah</span><span>✓ Kredit & Pinjaman</span>
+                <span>✓ Pengingat Otomatis</span><span>✓ Riwayat Lengkap</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="s6-right">
+            <div class="bento-card rollover-sim-dark stagger-item" id="rollover-card">
+              <div class="bc-head">
+                <div>
+                  <span class="micro-pill">SIMULASI INTERAKTIF</span>
+                  <h3>Auto-Rollover Bulan Berikutnya</h3>
+                </div>
+                <span class="spin-slow-sm">🔁</span>
+              </div>
+              <p class="sim-desc-dark">Pilih layanan di sebelah kiri, lalu klik <b>Tandai Lunas</b> untuk melihat tanggal bergulir otomatis.</p>
+
+              <div class="ro-ticket-dark" id="ro-ticket">
+                <div class="rt-top">
+                  <div>
+                    <strong id="ro-title">🎬 Netflix Family</strong>
+                    <small id="ro-method">Metode: Auto-Debit BCA · Siklus Bulanan</small>
+                  </div>
+                  <span class="status-badge badge-amber blink-soft" id="ro-badge">⏳ H-3</span>
+                </div>
+                <div class="rt-mid-dark">
+                  <div><span>Nominal</span><b id="ro-price">Rp 186.000</b></div>
+                  <div><span>Jatuh Tempo</span><b id="ro-date" class="ro-date-val">28 Nov 2026</b></div>
+                </div>
+                <div class="rt-log-dark" id="ro-log">Menunggu konfirmasi pembayaran bulan November...</div>
+              </div>
+
+              <div class="ro-mini-stats">
+                <div><b>100%</b><small>Auto-Sync Sheets</small></div>
+                <div><b>H-3</b><small>Alert Calendar</small></div>
+                <div><b>0x</b><small>Input Ulang</small></div>
+              </div>
+
+              <div class="ro-actions">
+                <button class="btn-primary-em" id="btn-rollover">✓ Tandai Lunas & Auto-Rollover</button>
+                <button class="btn-ghost-dark" id="btn-rollover-reset">↺ Reset</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 07: FAMILY HUB & KALENDER MANDIRI (CLEAN SAAS)                -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="7" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Family Hub & Kalender Mandiri</h2>
+          </div>
+          <div class="sh-right"><span class="micro-pill">Klik Avatar & Tanggal Kalender</span></div>
+        </header>
+
+        <div class="s7-top-row">
+          <div class="bento-card s7-mini stagger-item">
+            <div class="mini-av-group"><span class="av av-1">A</span><span class="av av-2">I</span><span class="av av-3">D</span></div>
+            <div><b>Multi Anggota</b><small>Profil & peran tiap anggota</small></div>
+          </div>
+          <div class="bento-card s7-mini stagger-item">
+            <span class="qm-ic ic-emerald">🎓</span>
+            <div><b>Pembayaran Pendidikan</b><small>SPP, les, & kebutuhan sekolah</small></div>
+          </div>
+          <div class="bento-card s7-mini-donut stagger-item">
+            <svg class="donut-svg" viewBox="0 0 42 42">
+              <circle cx="21" cy="21" r="15.9" fill="transparent" stroke="#e2e8f0" stroke-width="5"/>
+              <circle cx="21" cy="21" r="15.9" fill="transparent" stroke="#4f46e5" stroke-width="5" stroke-dasharray="48 52" stroke-dashoffset="25"/>
+              <circle cx="21" cy="21" r="15.9" fill="transparent" stroke="#10b981" stroke-width="5" stroke-dasharray="30 70" stroke-dashoffset="-23"/>
+              <circle cx="21" cy="21" r="15.9" fill="transparent" stroke="#f59e0b" stroke-width="5" stroke-dasharray="22 78" stroke-dashoffset="-53"/>
+            </svg>
+            <div><b>Pengeluaran Keluarga</b><small>48% Rumah · 30% Edu · 22% Rutin</small></div>
+          </div>
+        </div>
+
+        <div class="s7-bottom-split">
+          <div class="bento-card fam-hub-card stagger-item">
+            <div class="bc-head">
+              <h3>Family Hub & Pengingat Bersama</h3>
+              <span class="micro-pill">Filter Profil</span>
+            </div>
+            <div class="fam-avatars" id="fam-selector">
+              <button class="fav-btn active" data-member="all">Semua</button>
+              <button class="fav-btn" data-member="ayah">👨 Ayah</button>
+              <button class="fav-btn" data-member="ibu">👩 Ibu</button>
+              <button class="fav-btn" data-member="anak">🧒 Anak</button>
+            </div>
+            <div class="fam-feed" id="fam-feed">
+              <div class="ff-item" data-member="ayah"><span>🚗 Servis Rutin Mobil</span><small>Ayah · 29 Nov</small><b class="status-badge badge-amber">⏳ H-3</b></div>
+              <div class="ff-item" data-member="ibu"><span>🛒 Belanja & Utilitas</span><small>Ibu · 28 Nov</small><b class="status-badge badge-emerald">✓ Lunas</b></div>
+              <div class="ff-item" data-member="anak"><span>🎓 SPP Sekolah Bulan Nov</span><small>Anak · 30 Nov</small><b class="status-badge badge-amber blink-soft">⏳ H-3</b></div>
+              <div class="ff-item" data-member="ayah"><span>💳 Tagihan Kartu BCA</span><small>Ayah · 18 Nov</small><b class="status-badge badge-rose">⚠️ Terlewat</b></div>
+            </div>
+          </div>
+
+          <div class="bento-card cal-mandiri-card stagger-item">
+            <div class="bc-head">
+              <h3>Kalender Mandiri · Nov 2026</h3>
+              <span class="status-badge badge-indigo">⇄ Google Calendar</span>
+            </div>
+            <div class="cal-weekdays"><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span></div>
+            <div class="cal-grid" id="cal-grid">
+              <button class="cd muted">26</button><button class="cd muted">27</button><button class="cd muted">28</button><button class="cd muted">29</button><button class="cd muted">30</button><button class="cd muted">31</button><button class="cd">1</button>
+              <button class="cd">2</button><button class="cd">3</button><button class="cd">4</button><button class="cd">5</button><button class="cd">6</button><button class="cd">7</button><button class="cd">8</button>
+              <button class="cd">9</button><button class="cd">10</button><button class="cd">11</button><button class="cd">12</button><button class="cd">13</button><button class="cd">14</button><button class="cd">15</button>
+              <button class="cd">16</button><button class="cd">17</button>
+              <button class="cd has-ev ev-rose" data-day="18">18<i></i></button>
+              <button class="cd">19</button>
+              <button class="cd has-ev ev-indigo" data-day="20">20<i></i></button>
+              <button class="cd">21</button><button class="cd">22</button>
+              <button class="cd">23</button><button class="cd">24</button><button class="cd">25</button><button class="cd">26</button>
+              <button class="cd is-today" data-day="27">27</button>
+              <button class="cd has-ev ev-emerald" data-day="28">28<i></i></button>
+              <button class="cd">29</button>
+              <button class="cd has-ev ev-amber active" data-day="30">30<i></i></button>
+            </div>
+            <div class="cal-event-detail" id="cal-event-detail">
+              <span class="status-badge badge-amber">30 Nov · H-3</span>
+              <strong>SPP Sekolah Anak & Listrik Rumah</strong>
+              <small>Total: Rp 1.950.000 · Notif terkirim ke Ayah & Ibu</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 08: VEHICLE & DOCUMENT (DEEP BLUE LUXURY + INTERACTIVE VAULT) -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="8" data-theme="blue" data-logo="header-dark">
+        <header class="slide-header header-dark">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Vehicle & Document Management</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-indigo">Klik Kartu Brankas Dokumen</span></div>
+        </header>
+
+        <div class="s8-split">
+          <div class="bento-card s8-col stagger-item">
+            <div class="pp-head">
+              <span class="qm-ic ic-indigo">🚗</span>
+              <div><h3>Vehicle Management</h3><small>Perawatan, pajak, & polis kendaraan</small></div>
+              <span class="status-badge badge-emerald" style="margin-left:auto">2 Unit Terpantau</span>
+            </div>
+            <div class="odo-box-dark">
+              <div class="odo-flex">
+                <svg class="gauge-svg" viewBox="0 0 110 64" width="106" height="62">
+                  <path d="M12 56 A43 43 0 0 1 98 56" fill="none" stroke="rgba(148,163,184,0.25)" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M12 56 A43 43 0 0 1 92 34" fill="none" stroke="#38BDF8" stroke-width="8" stroke-linecap="round"/>
+                  <circle cx="55" cy="56" r="5" fill="#10B981"/>
+                </svg>
+                <div class="odo-info">
+                  <span>Odometer Servis Berkala</span>
+                  <b>38.800 / 40.000 km</b>
+                  <small>Pengingat otomatis: 1.200 km lagi ganti oli</small>
+                </div>
+              </div>
+            </div>
+            <div class="s8-subgrid dark-sub">
+              <div class="sub-box"><b>🔧 Jadwal Servis</b><small>Reminder km / bulan</small></div>
+              <div class="sub-box"><b>🪪 Pajak & STNK</b><small>Tahunan & 5 tahunan</small></div>
+              <div class="sub-box"><b>🛡️ Asuransi Mobil</b><small>All-Risk · Exp Agu 2027</small></div>
+              <div class="sub-box"><b>📜 Riwayat Servis</b><small>Arsip nota bengkel rapi</small></div>
+            </div>
+          </div>
+
+          <div class="bento-card s8-col stagger-item">
+            <div class="pp-head">
+              <span class="qm-ic ic-violet">📄</span>
+              <div><h3>Document Management</h3><small>Klik kartu dokumen untuk detail masa berlaku</small></div>
+            </div>
+            <div class="vault-cards" id="vault-cards">
+              <button class="vc vc-1" data-doc="KTP Elektronik · Seumur Hidup · Status Aman Terarsip"><span>KTP</span><b>✓ Aktif</b><small>Seumur Hidup</small></button>
+              <button class="vc vc-2 active-vc" data-doc="SIM A · Jatuh Tempo 30 Nov 2026 (H-3) · Siapkan perpanjangan!"><span>SIM A</span><b class="blink-amber-txt">⏳ H-3</b><small>Exp: 30 Nov 2026</small></button>
+              <button class="vc vc-3" data-doc="Paspor RI · Berlaku hingga 14 Agu 2029 · Pengingat H-180 aktif"><span>PASPOR</span><b>✓ Aman</b><small>Exp: Agu 2029</small></button>
+            </div>
+            <div class="vault-preview" id="vault-preview">SIM A · Jatuh Tempo 30 Nov 2026 (H-3) · Siapkan perpanjangan!</div>
+            <div class="s8-subgrid dark-sub">
+              <div class="sub-box"><b>🆔 KTP, SIM & Paspor</b><small>Pantau kedaluwarsa</small></div>
+              <div class="sub-box"><b>🏥 Polis Asuransi</b><small>Jiwa & kesehatan keluarga</small></div>
+              <div class="sub-box"><b>💻 Garansi Elektronik</b><small>Laptop, AC, & kulkas</small></div>
+              <div class="sub-box"><b>🔔 Auto-Alert</b><small>Notifikasi H-30, H-7, H-3</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card alert-timeline dark-timeline stagger-item">
+          <span class="at-label">SISTEM PENGINGAT BERTAHAP</span>
+          <div class="at-nodes">
+            <div class="at-node"><span class="at-dot"></span><b>H-30</b><small>Persiapan</small></div>
+            <div class="at-line"><i class="pulse-travel"></i></div>
+            <div class="at-node"><span class="at-dot"></span><b>H-7</b><small>Notif Awal</small></div>
+            <div class="at-line"><i class="pulse-travel"></i></div>
+            <div class="at-node active-amber"><span class="at-dot blink-amber"></span><b>H-3</b><small>Prioritas</small></div>
+            <div class="at-line"><i class="pulse-travel"></i></div>
+            <div class="at-node active-rose"><span class="at-dot"></span><b>Hari H</b><small>Jatuh Tempo</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 09: AI PERSONAL ASSISTANT & MULTI-RECEIPT SCANNER             -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="9" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">AI Personal Assistant</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-indigo">✨ AI Smart Scanner Interaktif</span></div>
+        </header>
+
+        <div class="s9-split">
+          <div class="s9-left">
+            <div class="bento-card ai-cap stagger-item"><div class="ai-top"><span class="ai-n">01</span><span class="micro-pill">OCR Struk</span></div><b>Scan Tagihan</b><small>Baca foto/PDF tagihan otomatis</small></div>
+            <div class="bento-card ai-cap stagger-item"><div class="ai-top"><span class="ai-n">02</span><span class="micro-pill">Auto-Date</span></div><b>Deteksi Jatuh Tempo</b><small>Catat tanggal bayar instan</small></div>
+            <div class="bento-card ai-cap stagger-item"><div class="ai-top"><span class="ai-n">03</span><span class="micro-pill">Sub Detect</span></div><b>Kelola Subscription</b><small>Lacak langganan berulang</small></div>
+            <div class="bento-card ai-cap stagger-item"><div class="ai-top"><span class="ai-n">04</span><span class="micro-pill">Trend AI</span></div><b>Analisis Pengeluaran</b><small>Pola & grafik biaya bulanan</small></div>
+            <div class="bento-card ai-cap stagger-item"><div class="ai-top"><span class="ai-n">05</span><span class="micro-pill">Daily Digest</span></div><b>Ringkasan Kewajiban</b><small>Rangkuman prioritas harian</small></div>
+            <div class="bento-card ai-cap stagger-item"><div class="ai-top"><span class="ai-n">06</span><span class="micro-pill">Hemat 15%</span></div><b>Rekomendasi Cerdas</b><small>Saran efisiensi langganan</small></div>
+          </div>
+
+          <div class="s9-right">
+            <div class="bento-card scanner-box stagger-item">
+              <div class="bc-head">
+                <h3>Simulasi AI Smart Scanner</h3>
+                <span class="ai-sparkle spin-slow-sm">✨</span>
+              </div>
+              <div class="receipt-tabs" id="receipt-tabs">
+                <button class="rt-btn active" data-v="PLN Pascabayar" data-p="Rp 485.000" data-d="20 Des 2026" data-c="Tagihan">⚡ PLN</button>
+                <button class="rt-btn" data-v="Netflix Family" data-p="Rp 186.000" data-d="28 Des 2026" data-c="Subscription">🎬 Netflix</button>
+                <button class="rt-btn" data-v="Pajak STNK Mobil" data-p="Rp 2.150.000" data-d="15 Jan 2027" data-c="Kendaraan">🚗 STNK</button>
+              </div>
+              <div class="scanner-stage" id="scanner-stage">
+                <div class="receipt-mock">
+                  <div class="rm-head">STRUK TAGIHAN DIGITAL</div>
+                  <div class="rm-row"><span>Provider</span><b id="rm-vendor">PLN Pascabayar</b></div>
+                  <div class="rm-row"><span>Total</span><b id="rm-price">Rp 485.000</b></div>
+                  <div class="rm-row"><span>Jatuh Tempo</span><b id="rm-date">20 Des 2026</b></div>
+                  <div class="rm-row"><span>Kategori</span><b id="rm-cat">Tagihan</b></div>
+                  <div class="ocr-dots"><i></i><i></i><i></i></div>
+                </div>
+                <div class="laser-beam" id="laser-beam"></div>
+              </div>
+              <div class="scan-result" id="scan-result">
+                <div class="sr-head">Hasil Ekstraksi AI → Google Sheets</div>
+                <div class="sr-pills" id="sr-pills"><span>Klik tombol untuk mencoba simulasi scan</span></div>
+              </div>
+              <div class="ro-actions">
+                <button class="btn-primary-indigo" id="btn-ai-scan">✨ Simulasikan Scan AI</button>
+                <button class="btn-ghost" id="btn-ai-reset">↺</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 10: LOGO MORPH INTERLUDE 2 (DEEP BLUE LUXURY)                 -->
+      <!-- =================================================================== -->
+      <section class="slide slide-interlude" data-slide="10" data-theme="blue" data-logo="center">
+        <div class="interlude-rings">
+          <div class="orbit-ring orbit-outer spin-slow"></div>
+          <div class="orbit-ring orbit-inner spin-reverse"></div>
+        </div>
+        <div class="interlude-content">
+          <div class="interlude-logo-spacer"></div>
+          <div class="interlude-pill stagger-item">BAGIAN 02 · VALIDASI PASAR & KEUNGGULAN</div>
+          <h2 class="interlude-title stagger-item">Posisi Pasar & Bisnis Acuan</h2>
+          <div class="interlude-orbit-cards stagger-item">
+            <div class="io-card float-a"><span class="comp-mini cm-rm">R</span><b>Rocket Money</b><small>Sub & Cash</small></div>
+            <div class="io-card float-b"><span class="comp-mini cm-bb">B</span><b>Bobby</b><small>Sub Tracker</small></div>
+            <div class="io-card float-c"><span class="comp-mini cm-gc">31</span><b>Google Calendar</b><small>Jadwal Digital</small></div>
+            <div class="io-card float-a"><span class="comp-mini cm-cz">cozi</span><b>Cozi</b><small>Family Hub</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 11: BISNIS ACUAN FINANCIAL & SUB (DEEP BLUE LUXURY)           -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="11" data-theme="blue" data-logo="header-dark">
+        <header class="slide-header header-dark">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Bisnis Acuan: Financial & Subscription</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-indigo">Referensi Global Terbukti</span></div>
+        </header>
+
+        <div class="s11-rows">
+          <div class="bento-card bench-row stagger-item">
+            <div class="br-brand">
+              <div class="comp-logo cl-rocket">R</div>
+              <div><h3>Rocket Money</h3><small>Pelacak langganan & pengeluaran berulang</small></div>
+            </div>
+            <div class="br-ui-mock dark-mock">
+              <div class="bum-top"><span>Subscriptions</span><b>$64.99/mo</b></div>
+              <div class="eq-bars"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="bum-apps">
+                <span><b class="ab-nf">N</b> Netflix $15.49</span>
+                <span><b class="ab-sp">♪</b> Spotify $10.99</span>
+                <span><b class="ab-ic">☁</b> iCloud $2.99</span>
+              </div>
+            </div>
+            <div class="br-pills dark-pills-col">
+              <span>✓ Subscription tracking</span>
+              <span>✓ Recurring expense monitoring</span>
+              <span>✓ Financial overview</span>
+            </div>
+          </div>
+
+          <div class="bento-card bench-row stagger-item">
+            <div class="br-brand">
+              <div class="comp-logo cl-bobby">B</div>
+              <div><h3>Bobby</h3><small>Pencatat & pemantau layanan berlangganan</small></div>
+            </div>
+            <div class="br-ui-mock dark-mock">
+              <div class="bum-top"><span>My Subscriptions</span><b>3 Aktif</b></div>
+              <div class="bum-apps">
+                <span><b class="ab-nf">N</b> Netflix · Rp 186rb</span>
+                <span><b class="ab-sp">♪</b> Spotify · Rp 55rb</span>
+                <span><b class="ab-gpt">✦</b> ChatGPT · Rp 299rb</span>
+              </div>
+            </div>
+            <div class="br-pills dark-pills-col">
+              <span>✓ Pencatatan subscription</span>
+              <span>✓ Pengelompokan biaya</span>
+              <span>✓ Pemantauan tanggal bayar</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-banner-dark glow-indigo compact stagger-item">
+          <strong>Insight Pasar:</strong> <span>Terbukti diminati untuk kontrol langganan, namun <b>belum mencakup keluarga, kendaraan, & dokumen</b>.</span>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 12: BISNIS ACUAN CALENDAR & FAMILY (CLEAN SAAS)               -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="12" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Bisnis Acuan: Calendar & Family</h2>
+          </div>
+          <div class="sh-right"><span class="micro-pill">Adopsi Jadwal Keluarga Luas</span></div>
+        </header>
+
+        <div class="s11-rows">
+          <div class="bento-card bench-row stagger-item">
+            <div class="br-brand">
+              <div class="comp-logo cl-gcal">31</div>
+              <div><h3>Google Calendar</h3><small>Kalender digital untuk jadwal & pengingat</small></div>
+            </div>
+            <div class="br-ui-mock">
+              <div class="bum-top"><span>Calendar Layers</span><span class="live-dot blink-emerald"></span></div>
+              <div class="bum-list">
+                <span>🟦 My Calendar · Pribadi</span>
+                <span>🟪 Family Agenda · Bersama</span>
+                <span>🟩 Work & Recurring Tasks</span>
+              </div>
+            </div>
+            <div class="br-pills">
+              <span>✓ Kalender digital</span>
+              <span>✓ Pengingat aktivitas</span>
+              <span>✓ Jadwal berulang (recurring)</span>
+            </div>
+          </div>
+
+          <div class="bento-card bench-row stagger-item">
+            <div class="br-brand">
+              <div class="comp-logo cl-cozi">cozi</div>
+              <div><h3>Cozi</h3><small>Pengelola aktivitas & kebutuhan keluarga</small></div>
+            </div>
+            <div class="br-ui-mock">
+              <div class="bum-top"><span>Family Schedule</span><b>Hari Ini</b></div>
+              <div class="bum-list">
+                <span>09.00 · Rapat Orang Tua</span>
+                <span>16.00 · Antar Les Anak</span>
+                <span>10.00 · Jadwal Dokter</span>
+              </div>
+            </div>
+            <div class="br-pills">
+              <span>✓ Family calendar</span>
+              <span>✓ Shared schedules</span>
+              <span>✓ Aktivitas keluarga</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-banner-dark compact stagger-item">
+          <strong>Insight Pasar:</strong> <span>Kuat dalam sinkronisasi jadwal, namun <b>tidak mengelola tagihan, langganan, & AI finansial</b>.</span>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 13: PERBANDINGAN MATRIX (DEEP BLUE LUXURY)                    -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="13" data-theme="blue" data-logo="header-dark">
+        <header class="slide-header header-dark">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Perbandingan dengan Bisnis Acuan</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-emerald">LifeManage 6/6 Lengkap</span></div>
+        </header>
+
+        <div class="bento-card matrix-wrap dark-matrix stagger-item">
+          <div class="mx-grid">
+            <div class="mx-h mx-feat">Fitur Utama Platform</div>
+            <div class="mx-h"><span class="comp-mini cm-rm">R</span> Rocket Money</div>
+            <div class="mx-h"><span class="comp-mini cm-bb">B</span> Bobby</div>
+            <div class="mx-h"><span class="comp-mini cm-gc">31</span> Google Cal</div>
+            <div class="mx-h"><span class="comp-mini cm-cz">cozi</span> Cozi</div>
+            <div class="mx-h mx-our breathing-border">LifeManage ★</div>
+
+            <div class="mx-f">Subscription Management</div>
+            <div class="mx-v ok">✓</div><div class="mx-v ok">✓</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v our">✓</div>
+
+            <div class="mx-f">Financial Management</div>
+            <div class="mx-v ok">✓</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v our">✓</div>
+
+            <div class="mx-f">Family Management</div>
+            <div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v ok">✓</div><div class="mx-v our">✓</div>
+
+            <div class="mx-f">Calendar & Reminders</div>
+            <div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v ok">✓</div><div class="mx-v ok">✓</div><div class="mx-v our">✓</div>
+
+            <div class="mx-f">Vehicle & Document</div>
+            <div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v our">✓</div>
+
+            <div class="mx-f">AI Personal Assistant</div>
+            <div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v no">—</div><div class="mx-v our">✓</div>
+          </div>
+        </div>
+
+        <div class="bento-banner-dark glow-indigo compact stagger-item">
+          <div class="vs-summary">
+            <span class="sl-pill">4 Aplikasi Terpisah</span>
+            <span class="flow-pulse-arrow">⟶</span>
+            <span class="sl-pill pill-em">1 Ekosistem All-in-One LifeManage (100% Cakupan)</span>
+            <small>Menggantikan spreadsheet manual & banyak aplikasi sekaligus.</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 14: KEUNGGULAN KOMPETITIF (CLEAN SAAS)                        -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="14" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Keunggulan Kompetitif</h2>
+          </div>
+          <div class="sh-right"><span class="status-badge badge-indigo">What Makes Us Different?</span></div>
+        </header>
+
+        <div class="s14-quads-wrap">
+          <div class="bento-card quad-card stagger-item">
+            <div class="qc-head"><span class="step-num bg-indigo">01</span><h3>All-in-One Management</h3></div>
+            <p>Subscription, tagihan, keluarga, kendaraan, & dokumen dalam satu kontrol.</p>
+            <div class="qc-proof">
+              <span class="brand-logo-sq bl-nf">N</span>
+              <span class="brand-logo-sq bl-sp">♪</span>
+              <span>💳 Finance</span><span>👪 Family</span><span>🚗 Aset</span><span>📄 Dok</span>
+            </div>
+          </div>
+
+          <div class="bento-card quad-card stagger-item">
+            <div class="qc-head"><span class="step-num bg-violet">02</span><h3>Integrated Calendar</h3></div>
+            <p>Seluruh jatuh tempo dan tanggal penting otomatis masuk kalender pintar.</p>
+            <div class="qc-proof"><span class="badge-amber">⏳ H-3</span><span class="badge-rose">⚠️ Terlewat</span><span class="badge-emerald">⇄ Google Cal</span></div>
+          </div>
+
+          <div class="bento-card quad-card stagger-item">
+            <div class="qc-head"><span class="step-num bg-emerald">03</span><h3>Personal & Family</h3></div>
+            <p>Fleksibel untuk individu maupun kolaborasi seluruh anggota keluarga.</p>
+            <div class="qc-proof"><span class="av-sm">A</span><span class="av-sm">I</span><span class="av-sm">D</span><span class="av-sm">B</span><span>Shared Hub & SPP</span></div>
+          </div>
+
+          <div class="bento-card quad-card stagger-item">
+            <div class="qc-head"><span class="step-num bg-amber">04</span><h3>Smart Automation</h3></div>
+            <p>Dibantu AI Scanner, Auto-Rollover, analisis tren, & rekomendasi hemat.</p>
+            <div class="qc-proof"><span>✨ OCR Struk</span><span>🔁 Auto-Rollover</span><span>📊 Saving Tips</span></div>
+          </div>
+
+          <div class="quad-center-hub">
+            <div class="qch-ring spin-slow"></div>
+            <div class="qch-pulse"></div>
+            <svg viewBox="0 0 120 104" width="32" height="28">
+              <polygon points="12,28 32,14 32,72 12,74" fill="#4F46E5"/>
+              <polygon points="12,74 32,72 58,72 58,92 31,92" fill="#7C3AED"/>
+              <polygon points="32,14 58,35 58,57 32,38" fill="#6366F1"/>
+              <polygon points="58,35 88,14 108,28 108,74 86,56 86,39 58,57" fill="#8B5CF6"/>
+              <polygon points="58,56 80,74 58,92" fill="#10B981"/>
+              <polygon points="86,56 108,74 86,92" fill="#10B981"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 15: LOGO MORPH INTERLUDE 3 (DEEP BLUE LUXURY)                 -->
+      <!-- =================================================================== -->
+      <section class="slide slide-interlude" data-slide="15" data-theme="blue" data-logo="center">
+        <div class="interlude-rings">
+          <div class="orbit-ring orbit-outer spin-slow"></div>
+          <div class="orbit-ring orbit-inner spin-reverse"></div>
+        </div>
+        <div class="interlude-content">
+          <div class="interlude-logo-spacer"></div>
+          <div class="interlude-pill stagger-item">BAGIAN 03 · MODEL BISNIS & ROADMAP</div>
+          <h2 class="interlude-title stagger-item">Monetisasi Berkelanjutan & Visi Skala</h2>
+          <div class="interlude-orbit-cards stagger-item">
+            <div class="io-card float-a"><span class="dot-emerald"></span><b>Freemium SaaS</b><small>Rp 0 – Rp 59rb</small></div>
+            <div class="io-card float-b"><span class="dot-indigo"></span><b>Annual & B2B</b><small>Retensi Tinggi</small></div>
+            <div class="io-card float-c"><span class="dot-violet"></span><b>4-Phase Roadmap</b><small>Menuju Life OS</small></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 16: MODEL PENDAPATAN (DEEP BLUE LUXURY + INTERACTIVE TIERS)   -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="16" data-theme="blue" data-logo="header-dark">
+        <header class="slide-header header-dark">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Model Pendapatan</h2>
+          </div>
+          <div class="sh-right">
+            <div class="billing-toggle dark-toggle" id="billing-toggle">
+              <button class="bt-opt active" data-plan="monthly">Bulanan</button>
+              <button class="bt-opt" data-plan="annual">Tahunan <span class="save-tag">-20%</span></button>
+            </div>
+          </div>
+        </header>
+
+        <div class="s16-tiers" id="pricing-tiers">
+          <div class="bento-card tier-card stagger-item">
+            <span class="tier-icon">🌱</span>
+            <div class="tc-name">Free Plan</div>
+            <div class="tc-price" data-m="Rp 0" data-y="Rp 0">Rp 0</div>
+            <small class="tc-cycle">/ bulan</small>
+            <div class="tc-pills dark-pills-col">
+              <span>✓ Fitur dasar</span>
+              <span>✓ Pencatatan terbatas</span>
+              <span>✓ Pengingat standar</span>
+            </div>
+          </div>
+
+          <div class="bento-card tier-card tier-popular-dark breathing-border stagger-item">
+            <div class="pop-ribbon"><span class="btn-shimmer"></span>PALING POPULER</div>
+            <span class="tier-icon">👑</span>
+            <div class="tc-name">Personal Pro</div>
+            <div class="tc-price text-emerald" data-m="Rp 29.000" data-y="Rp 23.000">Rp 29.000</div>
+            <small class="tc-cycle">/ bulan</small>
+            <div class="tc-pills dark-pills-col">
+              <span>✓ Semua fitur utama</span>
+              <span>✓ Data tanpa batas</span>
+              <span>✓ Analisis keuangan</span>
+              <span>✓ AI Assistant (terbatas)</span>
+            </div>
+          </div>
+
+          <div class="bento-card tier-card stagger-item">
+            <span class="tier-icon">👪</span>
+            <div class="tc-name">Family Plan</div>
+            <div class="tc-price" data-m="Rp 59.000" data-y="Rp 47.000">Rp 59.000</div>
+            <small class="tc-cycle">/ bulan</small>
+            <div class="tc-pills dark-pills-col">
+              <span>✓ Hingga 5 anggota</span>
+              <span>✓ Berbagi jadwal & tugas</span>
+              <span>✓ Manajemen keluarga</span>
+              <span>✓ Prioritas dukungan</span>
+            </div>
+          </div>
+
+          <div class="bento-card tier-card stagger-item">
+            <span class="tier-icon">✨</span>
+            <div class="tc-name">AI Add-on</div>
+            <div class="tc-price text-indigo-bright" data-m="Rp 19–29 rb" data-y="Rp 15–23 rb">Rp 19–29 rb</div>
+            <small class="tc-cycle">/ bulan</small>
+            <div class="tc-pills dark-pills-col">
+              <span>✓ AI Assistant penuh</span>
+              <span>✓ Scan & input otomatis</span>
+              <span>✓ Rekomendasi lengkap</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="s16-other-row stagger-item">
+          <div class="bento-card other-rev"><span class="qm-ic ic-emerald">🤝</span><div><b>Partnership</b><small>Komisi mitra pembayaran, asuransi, edukasi</small></div></div>
+          <div class="bento-card other-rev"><span class="qm-ic ic-indigo">📅</span><div><b>Annual Plan</b><small>Paket tahunan hemat & retensi tinggi</small></div></div>
+          <div class="bento-card other-rev"><span class="qm-ic ic-violet">🏢</span><div><b>B2B / Corporate</b><small>Versi khusus komunitas & perusahaan</small></div></div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 17: POTENSI PENGEMBANGAN BISNIS (CLEAN SAAS + VISUALS)        -->
+      <!-- =================================================================== -->
+      <section class="slide" data-slide="17" data-theme="light" data-logo="header-light">
+        <header class="slide-header">
+          <div class="sh-left">
+            <span class="sh-brand">LifeManage</span><span class="sh-sep">/</span>
+            <h2 class="sh-title">Potensi Pengembangan Bisnis</h2>
+          </div>
+          <div class="sh-right"><span class="micro-pill">Roadmap 4 Tahap Pertumbuhan</span></div>
+        </header>
+
+        <div class="roadmap-stage">
+          <svg class="roadmap-curve-svg" viewBox="0 0 1180 390" fill="none" preserveAspectRatio="none">
+            <path class="growth-path" d="M 40 340 C 300 320, 520 230, 780 150 C 960 95, 1080 55, 1145 28" stroke="url(#roadGrad)" stroke-width="4" stroke-linecap="round"/>
+            <circle class="growth-beacon" cx="1145" cy="28" r="7" fill="#10B981"/>
+            <defs>
+              <linearGradient id="roadGrad" x1="40" y1="340" x2="1145" y2="28" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.3"/><stop offset="60%" stop-color="#7C3AED" stop-opacity="0.7"/><stop offset="100%" stop-color="#10B981" stop-opacity="1"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="roadmap-cols">
+            <div class="bento-card road-step rs-1 stagger-item">
+              <div class="rs-top"><span class="step-num bg-indigo">1</span><span class="micro-pill">0–6 Bulan</span></div>
+              <div class="rs-visual"><span class="brand-logo-sq bl-nf">N</span><span class="brand-logo-sq bl-sp">♪</span><span class="brand-logo-sq bl-yt">▶</span></div>
+              <h3>Subscription Management</h3>
+              <p>Kelola seluruh layanan berlangganan dalam satu tempat.</p>
+              <div class="rs-foot">MVP · Early Adopters</div>
+            </div>
+
+            <div class="bento-card road-step rs-2 stagger-item">
+              <div class="rs-top"><span class="step-num bg-indigo">2</span><span class="micro-pill">6–12 Bulan</span></div>
+              <div class="rs-visual"><span>💳 Tagihan</span><span>📊 Arus Kas</span></div>
+              <h3>Personal Financial</h3>
+              <p>Tagihan, cicilan, & arus kas pribadi terencana.</p>
+              <div class="rs-foot">Finance Sync · Alerts</div>
+            </div>
+
+            <div class="bento-card road-step rs-3 stagger-item">
+              <div class="rs-top"><span class="step-num bg-violet">3</span><span class="micro-pill">12–18 Bulan</span></div>
+              <div class="rs-visual"><span class="av-sm">A</span><span class="av-sm">I</span><span class="av-sm">D</span><span>🎓 SPP & Rumah</span></div>
+              <h3>Family Management</h3>
+              <p>Pendidikan, jadwal, & tanggung jawab bersama.</p>
+              <div class="rs-foot">Family Hub · Shared Cal</div>
+            </div>
+
+            <div class="bento-card road-step rs-4 dark-finale breathing-border stagger-item">
+              <div class="rs-top"><span class="step-num bg-emerald">4</span><span class="status-badge badge-emerald">&gt; 18 Bulan</span></div>
+              <div class="rs-visual"><span>🚗 Aset</span><span>📄 Dok</span><span>✨ AI OS</span></div>
+              <h3>Life Operating System</h3>
+              <p>One platform for everyday life dengan AI penuh.</p>
+              <div class="rs-foot foot-em">AI Life OS · Ekosistem Penuh</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- SLIDE 18: CLOSING LOGO MORPH (DEEP BLUE LUXURY)                     -->
+      <!-- =================================================================== -->
+      <section class="slide slide-interlude" data-slide="18" data-theme="blue" data-logo="center">
+        <div class="interlude-rings">
+          <div class="orbit-ring orbit-outer spin-slow"></div>
+          <div class="orbit-ring orbit-inner spin-reverse"></div>
+        </div>
+        <div class="interlude-content">
+          <div class="interlude-logo-spacer"></div>
+          <div class="interlude-pill stagger-item">TERIMA KASIH · LIFEMANAGE</div>
+          <h2 class="interlude-title stagger-item">One Platform to Manage Your Everyday Life.</h2>
+          <div class="interlude-orbit-cards stagger-item">
+            <div class="io-card float-a"><span class="dot-indigo"></span><b>Subscription</b></div>
+            <div class="io-card float-b"><span class="dot-emerald"></span><b>Keuangan</b></div>
+            <div class="io-card float-c"><span class="dot-violet"></span><b>Keluarga</b></div>
+            <div class="io-card float-a"><span class="dot-indigo"></span><b>Kendaraan</b></div>
+            <div class="io-card float-b"><span class="dot-emerald"></span><b>Dokumen</b></div>
+            <div class="io-card float-c"><span class="dot-violet"></span><b>AI Assistant</b></div>
+          </div>
+          <div class="closing-actions stagger-item">
+            <button class="btn-primary-em" id="btn-goto-demo">⚡ Buka Demo Dashboard (Slide 02)</button>
+            <button class="btn-ghost-dark" id="btn-restart-deck">↺ Ulangi dari Cover</button>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Floating Bottom Navigation HUD -->
+  <nav class="deck-nav-hud" aria-label="Navigasi Presentasi">
+    <button class="nav-btn" id="btn-prev" title="Slide Sebelumnya (←)">←</button>
+    <button class="nav-indicator" id="btn-overview" title="Lihat Semua Slide (G)">
+      <span id="slide-counter">01 / 18</span>
+      <span class="nav-slide-name" id="nav-slide-name">Cover</span>
+    </button>
+    <button class="nav-btn" id="btn-next" title="Slide Berikutnya (→)">→</button>
+  </nav>
+
+  <!-- Quick Slide Overview Drawer -->
+  <div class="overview-modal" id="overview-modal" aria-hidden="true">
+    <div class="overview-panel">
+      <div class="ov-head">
+        <h3>Navigasi Cepat Slide (18 Slide)</h3>
+        <button class="nav-btn" id="btn-close-overview">✕</button>
+      </div>
+      <div class="ov-grid" id="ov-grid"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
